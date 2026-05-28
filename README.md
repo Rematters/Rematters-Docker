@@ -2,6 +2,14 @@
 
 Standalone Docker variant of Rematters (based on the current Home Assistant app backend and UI).
 
+## Initial release (v0.1.26-docker)
+
+- Standalone FastAPI app with the same vault UI and API as the HA app
+- Matter, HomeKit, and Z-Wave code support
+- Local JSON storage with backup support
+- Optional Rematters Cloud sync via `options.json`
+- Dockerfile and `docker-compose.yml` ready for self-hosting
+
 ## Quick start
 
 ```bash
@@ -40,3 +48,8 @@ Set in `data/options.json`:
 
 - Home Assistant Supervisor APIs are not available in this Docker variant.
 - `Pull from HA` only works when `SUPERVISOR_TOKEN` and Supervisor endpoint are present.
+
+## Related
+
+- [Rematters-HA](https://github.com/Rematters/Rematters-HA)
+- [Rematters-Webviewer](https://github.com/Rematters/Rematters-Webviewer)
