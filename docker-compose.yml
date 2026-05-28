@@ -1,0 +1,15 @@
+services:
+  rematters:
+    build:
+      context: .
+    container_name: rematters-docker
+    restart: unless-stopped
+    ports:
+      - "${REMATTERS_PORT:-8099}:8099"
+    environment:
+      REMATTERS_PORT: "8099"
+      REMATTERS_DATA: "/data"
+      REMATTERS_OPTIONS: "/data/options.json"
+      REMATTERS_INGRESS_FILTER: "${REMATTERS_INGRESS_FILTER:-0}"
+    volumes:
+      - ./data:/data

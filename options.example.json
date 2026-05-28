@@ -1,0 +1,7 @@
+{
+  "cloud_enabled": false,
+  "cloud_url": "https://rematters.casa",
+  "cloud_token": "",
+  "backup_interval_hours": 24,
+  "backup_keep_count": 10
+}
