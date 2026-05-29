@@ -13,7 +13,7 @@ _LOGGER = logging.getLogger("rematters.cloud")
 
 OPTIONS_PATH = "/data/options.json"
 # Identifies HA sync to the cloud API (avoids Plesk/Imunify “browser signature” 403 on Python-urllib).
-ADDON_API_VERSION = "0.1.27-docker"
+ADDON_API_VERSION = "0.1.28-docker"
 USER_AGENT = f"Rematters-Docker/{ADDON_API_VERSION} (+https://github.com/Rematters/Rematters-Docker)"
 
 
